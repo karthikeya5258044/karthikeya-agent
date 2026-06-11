@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karthikeya Agent</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header">
+    <div id="header-left">
+      <span id="logo">Karthikeya Agent</span>
+      <span id="mode-badge">OLLAMA</span>
+    </div>
+    <div id="status-dot" title="Status"></div>
+  </div>
+
+  <!-- Page info bar -->
+  <div id="page-bar">
+    <span id="page-title">No page indexed</span>
+    <button id="reindex-btn" title="Re-index current page">↺</button>
+  </div>
+
+  <!-- Loader section (hidden by JS on init) -->
+  <div id="loader-section"></div>
+
+  <!-- Chat area -->
+  <div id="chat" role="log" aria-live="polite"></div>
+
+  <!-- Empty state -->
+  <div id="empty-state">
+    <div id="empty-icon">🔍</div>
+    <div id="empty-text">Ask anything about this page</div>
+  </div>
+
+  <!-- Input -->
+  <div id="input-section">
+    <div id="input-row">
+      <textarea
+        id="q"
+        placeholder="Ask about this page..."
+        rows="1"
+        disabled
+      ></textarea>
+      <button id="send" disabled aria-label="Send">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+    <div id="input-hint">Powered by Ollama • 100% Local</div>
+  </div>
+
+  <script src="panel.js"></script>
+</body>
+</html>
